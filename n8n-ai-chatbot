@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "Add n8n AI chatbot workflow and README"
+git branch -M main
+git remote add origin https://github.com/YOUR_USERNAME/n8n-ai-chatbot.git
+git push -u origin main
